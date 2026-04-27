@@ -1,0 +1,30 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #0077ff;
+  color: white;
+}
+
+.header__nav {
+  display: flex;
+  gap: 15px;
+}
+
+.search-bar {
+  padding: 20px;
+}
+
+.search-bar__input {
+  padding: 10px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.home {
+  padding: 20px;
+}
+
+.home__placeholder {
+  color: gray;
+}
