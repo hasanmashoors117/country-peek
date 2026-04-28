@@ -1,0 +1,92 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background-color: var(--header-bg);
+  color: white;
+}
+
+.header__nav {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.theme-toggle {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--input-border);
+  cursor: pointer;
+  background: var(--card-bg);
+  color: var(--text);
+}
+
+.search-bar,
+.filter-bar {
+  padding: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.search-bar__input,
+.filter-bar select {
+  padding: 10px;
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  background: var(--card-bg);
+  color: var(--text);
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: 10px;
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--text);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card__flag {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card__body {
+  padding: 15px;
+}
+
+.home__status {
+  padding: 20px;
+}
+
+.country-page {
+  padding: 20px;
+}
+
+.back-btn {
+  padding: 10px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  background: var(--card-bg);
+  border: 1px solid var(--input-border);
+}
+
+.country-page__layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.border-badge {
+  margin: 5px;
+  padding: 5px 10px;
+  border: 1px solid var(--input-border);
+}
